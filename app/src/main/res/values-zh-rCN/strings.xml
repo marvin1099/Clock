@@ -777,4 +777,7 @@
     <string name="motorola_cover_screen_access_title">允许应用在外屏上运行</string>
     <string name="motorola_cover_screen_access_dialog_title">外屏访问权限（Motorola）</string>
     <string name="motorola_cover_screen_access_dialog_text">在 Motorola 翻盖手机上，只有 Motorola 设置允许的情况下，应用才能在外屏上打开。如果不允许，应用无法识别外屏，因此即使拥有“显示在其他应用的上层”权限，闹钟屏幕也不会打开，并且电源和音量按钮无法暂停或关闭闹钟。\n\n点击此卡片打开 Motorola 设置，然后在列表中开启此应用的权限。</string>
+    <string name="dates_overridden_count">排除 %1$d 天，添加 %2$d 天</string>
+    <string name="dates_excluded_only_count">排除 %d 天</string>
+    <string name="dates_added_only_count">添加 %d 天</string>
 </resources>

@@ -788,4 +788,7 @@
     <string name="motorola_cover_screen_access_title">Sta de app toe op het buitenscherm</string>
     <string name="motorola_cover_screen_access_dialog_title">Toegang tot buitenscherm (Motorola)</string>
     <string name="motorola_cover_screen_access_dialog_text">Op vouwtelefoons van Motorola kan een app alleen openen op het buitenste scherm wanneer toegestaan in de instellingen. Wanneer dit niet wordt toegestaan, kan de app het buitenscherm niet zien. Het wekkerscherm kan dus niet getoond worden, zelfs met \"Weergeven vóór andere apps\" ingeschakeld. Ook kunnen de aan/uit-knop en volumeknoppen de wekker niet sluimeren of uitzetten.\n\nTik om de Motorola-instellingen te openen en zet deze app aan in de lijst.</string>
+    <string name="dates_overridden_count">%1$d datums uitgesloten, %2$d toegevoegd</string>
+    <string name="dates_excluded_only_count">%d datums uitgesloten</string>
+    <string name="dates_added_only_count">%d datums toegevoegd</string>
 </resources>

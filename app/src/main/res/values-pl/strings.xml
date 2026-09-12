@@ -802,4 +802,7 @@
     <string name="motorola_cover_screen_access_title">Zezwól na działanie aplikacji na ekranie zewnętrznym</string>
     <string name="motorola_cover_screen_access_dialog_title">Dostęp do ekranu zewnętrznego (Motorola)</string>
     <string name="motorola_cover_screen_access_dialog_text">Na telefonach Motorola z klapką aplikacja może otwierać się na ekranie zewnętrznym tylko wtedy, gdy zezwolisz na to w ustawieniach Motoroli. Bez tego zezwolenia aplikacja nie ma dostępu do ekranu zewnętrznego, przez co ekran alarmu się na nim nie wyświetli (nawet mimo uprawnienia „Wyświetlanie nad innymi aplikacjami”), a przyciski zasilania i głośności nie będą mogły włączyć drzemki ani wyłączyć alarmu.\n\nDotknij tej karty, aby otworzyć ustawienia Motoroli, a następnie włącz tę aplikację na liście.</string>
+    <string name="dates_overridden_count">%1$d dat wykluczono, %2$d dodano</string>
+    <string name="dates_excluded_only_count">%d dat wykluczono</string>
+    <string name="dates_added_only_count">%d dat dodano</string>
 </resources>

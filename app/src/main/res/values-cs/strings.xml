@@ -794,4 +794,7 @@
     <string name="description_time_zone_icon">Časové pásmo</string>
     <string name="metric_notifications_title">Povolit oznámení v metrickém stylu</string>
     <string name="status_icons_to_display_title">Stavové ikony k zobrazení na kartách budíků</string>
+    <string name="dates_overridden_count">%1$d dat vynecháno, %2$d přidáno</string>
+    <string name="dates_excluded_only_count">%d dat vynecháno</string>
+    <string name="dates_added_only_count">%d dat přidáno</string>
 </resources>

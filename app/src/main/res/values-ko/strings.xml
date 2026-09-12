@@ -775,4 +775,7 @@
     <string name="display_active_timer_badge_title">타이머가 켜졌을 때 배지 표시</string>
     <string name="delete_timers_with_category_title">분류를 삭제할 때 타이머도 삭제</string>
     <string name="delete_timers_with_category_summary">끄면, 타이머를 기본 분류로 이동</string>
+    <string name="dates_overridden_count">%1$d개 날짜 제외됨, %2$d개 추가됨</string>
+    <string name="dates_excluded_only_count">%d개 날짜 제외됨</string>
+    <string name="dates_added_only_count">%d개 날짜 추가됨</string>
 </resources>

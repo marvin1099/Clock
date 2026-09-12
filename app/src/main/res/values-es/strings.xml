@@ -793,4 +793,7 @@
     <string name="motorola_cover_screen_access_title">Permitir la aplicación en la pantalla exterior</string>
     <string name="motorola_cover_screen_access_dialog_title">Acceso a la pantalla exterior (Motorola)</string>
     <string name="motorola_cover_screen_access_dialog_text">En los teléfonos plegables Motorola, una aplicación solo puede abrirse en la pantalla externa si tiene permiso en los ajustes de Motorola. Si no está permitida, la aplicación no puede detectar la pantalla externa, por lo que la pantalla de la alarma no se abrirá ahí (incluso si tiene el permiso «Mostrar sobre otras aplicaciones») y los botones de encendido y volumen no podrán posponer ni detener la alarma.\n\nToca esta tarjeta para abrir los ajustes de Motorola y activa esta aplicación en la lista.</string>
+    <string name="dates_overridden_count">%1$d fechas excluidas, %2$d añadidas</string>
+    <string name="dates_excluded_only_count">%d fechas excluidas</string>
+    <string name="dates_added_only_count">%d fechas añadidas</string>
 </resources>
