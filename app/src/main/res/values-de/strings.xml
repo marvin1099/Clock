@@ -771,4 +771,7 @@
     <string name="cover_screen_dialog_title">Wecker auf dem Sperrbildschirm anzeigen</string>
     <string name="cover_screen_dialog_text">Bei einigen Klapphandys wird der Weckerbildschirm auf dem Aussendisplay nicht angezeigt, wenn das Handy zugeklappt ist. Stattdessen erhältst du lediglich eine Benachrichtigung.\n\nMit der Berechtigung „Über anderen Apps einblenden“ kann die App den Weckerbildschirm auch bei geschlossenem Handy auf dem Aussendisplay anzeigen. So kannst du den Wecker auf Schlummern stellen oder ausschalten, ohne das Handy öffnen zu müssen.\n\nTippe auf diese Karte, um die Systemeinstellungen zu öffnen. Suche anschließend diese App in der Liste, um die Berechtigung zu aktivieren oder zu entziehen.</string>
     <string name="slide_zone_height_title">Höhe der Wischzone</string>
+    <string name="dates_overridden_count">%1$d Daten ausgeschlossen, %2$d hinzugefügt</string>
+    <string name="dates_excluded_only_count">%d Daten ausgeschlossen</string>
+    <string name="dates_added_only_count">%d Daten hinzugefügt</string>
 </resources>
