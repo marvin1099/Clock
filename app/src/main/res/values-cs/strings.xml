@@ -789,4 +789,7 @@
     <string name="city_digital_clock_size_title">Velikost digitálních hodin měst</string>
     <string name="city_analog_clock_size_title">Velikost analogových hodin měst</string>
     <string name="slide_zone_height_title">Výška posuvné zóny</string>
+    <string name="dates_overridden_count">%1$d dat vynecháno, %2$d přidáno</string>
+    <string name="dates_excluded_only_count">%d dat vynecháno</string>
+    <string name="dates_added_only_count">%d dat přidáno</string>
 </resources>
